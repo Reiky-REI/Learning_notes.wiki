@@ -1,1 +1,7 @@
-{}
+{
+  "strictLineBreaks": true,
+  "showLineNumber": true,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./attachments",
+  "uriCallbacks": true
+}
