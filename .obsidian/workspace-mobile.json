@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "eec928a7865ba777",
+        "id": "48b7443cf07ab321",
         "type": "tabs",
         "children": [
           {
-            "id": "9afa78e896c2d931",
+            "id": "4f0f5f913f04fee9",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -139,6 +139,7 @@
         "state": {
           "type": "outline",
           "state": {
+            "file": "202503270908.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -173,13 +174,17 @@
       "markdown-importer:打开 Markdown 格式转换器": false
     }
   },
-  "active": "9afa78e896c2d931",
+  "active": "4f0f5f913f04fee9",
   "lastOpenFiles": [
+    "math",
+    "未命名.md",
+    "math/函数.md",
+    "bigDataAndCloudComputing",
+    "bigDataAndCloudComputing/数据处理的任务.md",
+    "202503270908.md",
+    "202503270907.md",
     "Home.md",
-    "数据库数据采集.md",
-    "数据处理的任务.md",
-    "大数据处理.md",
-    "函数.md",
-    "未命名.md"
+    "bigDataAndCloudComputing/数据库数据采集.md",
+    "bigDataAndCloudComputing/大数据处理.md"
   ]
 }
