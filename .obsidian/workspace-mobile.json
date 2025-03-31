@@ -11,10 +11,14 @@
             "id": "4f0f5f913f04fee9",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "RobotMethineDesign/机器人本体基本结构.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "机器人本体基本结构"
             }
           }
         ]
@@ -176,8 +180,12 @@
   },
   "active": "4f0f5f913f04fee9",
   "lastOpenFiles": [
+    "RobotMethineDesign/机器人系统设计基础.md",
+    "RobotMethineDesign/机器人本体基本结构.md",
+    "RobotMethineDesign",
+    "/bigDataAndCloudComputing/大数据处理.md",
+    "/bigDataAndCloudComputing",
     "math",
-    "未命名.md",
     "math/函数.md",
     "bigDataAndCloudComputing",
     "bigDataAndCloudComputing/数据处理的任务.md",
