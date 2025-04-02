@@ -6,27 +6,6 @@ syms v_P_x;
 syms t;
 syms r11 r12 r21 r22;
 
-
-% // %% O点
-% // R1 = [r11;r12];
-% // A1 = [cos(theta1_o), -sin(theta1_o); sin(theta1_o), cos(theta1_o)];
-% // u1_o = [-29/2;0];
-% // u1_a = [29/2;0];
-% // r1o = R1 + A1*u1_o;
-% // r1a = R1 + A1*u1_a;
-% // r1o = R1 + A1 *u1_o;
-% // r1a = R1 + A1 *u1_a;
-% // fun1 = r1o - [0;0];
-% 
-% // %% A点
-% // R2 = R1 + [r21;r22];
-% // A2 = [cos(theta2_o), -sin(theta2_o); sin(theta2_o), cos(theta2_o)];
-% // u2_a = [-26/2;0];
-% // u2_p = [26/2;0];
-% // r2a = R2 + A2*u2_a;
-% // r2p = R2 + A2*u2_p;
-% // fun2 = r1a - r2a;
-
 %% 杆1
 R1_o = [r11;r12];
 A1_o = [cos(theta1_o) -sin(theta1_o); sin(theta1_o) cos(theta1_o)];
