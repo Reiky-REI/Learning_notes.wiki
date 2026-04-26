@@ -160,6 +160,18 @@
           "icon": "git-pull-request",
           "title": "Source Control"
         }
+      },
+      {
+        "id": "2a9a5a44afe23865",
+        "type": "leaf",
+        "state": {
+          "type": "footnotes",
+          "state": {
+            "file": "未命名.base"
+          },
+          "icon": "lucide-file-signature",
+          "title": "脚注"
+        }
       }
     ],
     "currentTab": 3
@@ -175,7 +187,10 @@
       "command-palette:打开命令面板": false,
       "obsidian-git:Open Git source control": false,
       "zk-prefixer:创建时间戳笔记": false,
-      "markdown-importer:打开 Markdown 格式转换器": false
+      "markdown-importer:打开 Markdown 格式转换器": false,
+      "workspaces:管理工作区布局": false,
+      "audio-recorder:开始/结束录音": false,
+      "random-note:开始漫游笔记": false
     }
   },
   "active": "d89c58ffecfab8fb",
